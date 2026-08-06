@@ -1,0 +1,58 @@
+DEBUG:root:This is debug
+INFO:root:Program started
+WARNING:root:This is warning
+ERROR:root:Something went wrong
+CRITICAL:root:Very serious problem
+DEBUG:root:This is debug
+INFO:root:Program started
+WARNING:root:This is warning
+ERROR:root:Something went wrong
+CRITICAL:root:Very serious problem
+ERROR:root:zero div error
+Traceback (most recent call last):
+  File "/Users/user/par/logging_par.py", line 14, in <module>
+    result=10/0
+           ~~^~
+ZeroDivisionError: division by zero
+2026-08-06 02:49:14,014 - DEBUG - This is debug
+2026-08-06 02:49:14,014 - INFO - Program started
+2026-08-06 02:49:14,014 - WARNING - This is warning
+2026-08-06 02:49:14,014 - ERROR - Something went wrong
+2026-08-06 02:49:14,014 - CRITICAL - Very serious problem
+2026-08-06 02:49:14,014 - ERROR - zero div error
+Traceback (most recent call last):
+  File "/Users/user/par/logging_par.py", line 16, in <module>
+    result = 10/0
+             ~~^~
+ZeroDivisionError: division by zero
+2026-08-06 02:50:11,539 - DEBUG - This is debug
+2026-08-06 02:50:11,539 - INFO - Program started
+2026-08-06 02:50:11,539 - WARNING - This is warning
+2026-08-06 02:50:11,539 - ERROR - Something went wrong
+2026-08-06 02:50:11,539 - CRITICAL - Very serious problem
+2026-08-06 02:50:11,539 - ERROR - zero div error
+Traceback (most recent call last):
+  File "/Users/user/par/logging_par.py", line 16, in <module>
+    result = 10/0
+             ~~^~
+ZeroDivisionError: division by zero
+2026-08-06 02:51:12,894 - DEBUG - This is debug
+2026-08-06 02:51:12,894 - INFO - Program started
+2026-08-06 02:51:12,894 - WARNING - This is warning
+2026-08-06 02:51:12,894 - ERROR - Something went wrong
+2026-08-06 02:51:12,895 - CRITICAL - Very serious problem
+2026-08-06 02:51:12,896 - ERROR - zero div error
+Traceback (most recent call last):
+  File "/Users/user/par/logging_par.py", line 16, in <module>
+    result = 10/0
+             ~~^~
+ZeroDivisionError: division by zero
+2026-08-06 02:51:12,914 - DEBUG - Dividing 10 by 2
+2026-08-06 02:51:12,914 - INFO - Division successful: 5.0
+2026-08-06 02:51:12,914 - DEBUG - Dividing 10 by 0
+2026-08-06 02:51:12,914 - ERROR - Cannot divide by zero
+Traceback (most recent call last):
+  File "/Users/user/par/logging_par.py", line 26, in divide
+    result = a / b
+             ~~^~~
+ZeroDivisionError: division by zero
